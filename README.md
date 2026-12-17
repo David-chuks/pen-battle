@@ -47,3 +47,4 @@ Not included yet:
 The tabletop is rendered in 3D, but gameplay physics will be simulated on a 2D plane in the next phase. The physics plane's X/Y coordinates will map to the scene's X/Z tabletop coordinates. This keeps the tabletop simulation deterministic while preserving the first-person 3D presentation.
 
 The desk grain is generated procedurally in the browser for this prototype. It is intentionally a subtle school-desk laminate rather than a highly patterned wood texture.
+Development branch created for testing new Pen Battle features.
